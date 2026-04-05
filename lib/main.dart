@@ -283,7 +283,7 @@ class _BluetoothAppState extends State<BluetoothApp> {
         ),
         backgroundColor: _isNavigationMode
             ? Colors.red
-            : (isEditMode ? Colors.orange : Colors.blue),
+            : (isEditMode ? Colors.red : Colors.blue),
       ),
       body: Column(
         children: [
