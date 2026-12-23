@@ -1,52 +1,23 @@
-# Miscellaneous
-*.class
-*.log
-*.pyc
-*.swp
-.DS_Store
-.atom/
-.build/
-.buildlog/
-.history
-.svn/
-.swiftpm/
-migrate_working_dir/
+# 비밀 값
+secrets.h
+service-account*.json
+google-services.json
+GoogleService-Info.plist
+firebase_options.dart
+.firebaserc
+.env*
+*.jks
+*.keystore
+key.properties
 
-# IntelliJ related
-*.iml
-*.ipr
-*.iws
-.idea/
-
-# The .vscode folder contains launch configuration and tasks you configure in
-# VS Code which you may wish to be included in version control, so this line
-# is commented out by default.
-#.vscode/
-
-# Flutter/Dart/Pub related
-**/doc/api/
-**/ios/Flutter/.last_build_id
+# 빌드 결과
+node_modules/
+build/
 .dart_tool/
-.flutter-plugins-dependencies
-.pub-cache/
-.pub/
-/build/
-/coverage/
+.gradle/
+local.properties
+.flutter-plugins*
+.pio/
 
-# Symbolication related
-app.*.symbols
-
-# Obfuscation related
-app.*.map.json
-
-# Android Studio will place build artifacts here
-/android/app/debug
-/android/app/profile
-/android/app/release
-
-# 플랫폼별 폴더 제외 (동료들이 각자 환경에서 생성하도록 함)
-/ios/
-/windows/
-/linux/
-/macos/
-/web/
+.DS_Store
+.idea/
